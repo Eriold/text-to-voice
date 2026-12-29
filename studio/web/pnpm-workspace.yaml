@@ -1,0 +1,8 @@
+packages:
+  - .
+minimumReleaseAge: 10080
+allowBuilds:
+  esbuild: true
+storeDir: ../.pnpm-store
+cacheDir: ../.cache/pnpm
+stateDir: ../.cache/pnpm-state

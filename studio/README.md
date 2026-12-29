@@ -1,5 +1,7 @@
 # Fish Speech Studio
 
+**Español** | [English](README.en.md)
+
 Interfaz React adicional para generar narraciones. El motor, los endpoints de la API original, Gradio y los comandos anteriores siguen intactos. Studio consume la API por HTTP; no carga un segundo modelo.
 
 ## Arrancar Studio
@@ -151,7 +153,7 @@ pnpm exec node e2e/real-smoke.mjs
 
 Guarda capturas, WAV descargados e informe en `studio/.data/verification/`. `studio/tests/check_existing_api.py` prueba directamente health/referencias/TTS de la API original. El entorno WSL existente ya aporta las dependencias de `studio/requirements.txt`; no se alteró para desarrollar Studio.
 
-Guía rápida en español: [cómo arrancar, requisitos y cómo detener Studio](../COMO_USAR_STUDIO.md).
+Más información: [guía de Studio en inglés](README.en.md) y [resumen del proyecto en español](../README.md).
 
 ## Archivos
 

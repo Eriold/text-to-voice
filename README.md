@@ -1,5 +1,7 @@
 # Fish Speech Local Studio
 
+**Español** | [English](README.en.md)
+
 Adaptación comunitaria independiente de [Fish Speech](https://github.com/fishaudio/fish-speech), mantenida por Daniel Montoya. Conserva el motor de Fish Speech basado en OpenAudio-S1-mini e incorpora una interfaz local de narración en React y flujos para textos largos.
 
 **Este proyecto no es oficial ni está respaldado por Fish Audio.** La atribución al proyecto original y su licencia se conservan en [NOTICE](NOTICE) y [LICENSE](LICENSE).

@@ -1,5 +1,7 @@
 # Diagnóstico de rendimiento — 2026-09-28
 
+**Español** | [English](PERFORMANCE.en.md)
+
 ## Alcance y conclusión
 
 Se midió la instalación actual sin modificar motor, parámetros persistentes, dependencias ni Windows. No se hizo una actualización upstream ni se reinició el servicio. El servidor usa CUDA/FP16 y no tiene `--compile`. Antes de la prueba no había trabajos Studio activos.

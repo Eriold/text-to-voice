@@ -1,4 +1,18 @@
 <div align="center">
+<h1>Fish Speech Local Studio</h1>
+
+Adaptación comunitaria independiente de [Fish Speech / OpenAudio-S1-mini](https://github.com/fishaudio/fish-speech), mantenida por Daniel Montoya. Conserva el motor Fish Speech e incorpora un estudio local de narración con React y perfiles opcionales de ejecución.
+
+Este proyecto no es oficial ni está respaldado por Fish Audio. Se conserva la atribución y licencia upstream en [LICENSE](LICENSE) y [NOTICE](NOTICE).
+
+El perfil opcional `-Background` redujo el tiempo de una solicitud corta en una medición local documentada (~66 % frente al perfil habitual). La preparación inicial compilada tomó unos 6 min 25 s, el audio entre perfiles fue diferente y esa medición no predice la velocidad de otras narraciones. Ver [resultados y límites](studio/PERFORMANCE.md).
+</div>
+
+---
+
+## Documentación del proyecto Fish Speech upstream
+
+<div align="center">
 <h1>Fish Speech</h1>
 
 **English** | [简体中文](docs/README.zh.md) | [Portuguese](docs/README.pt-BR.md) | [日本語](docs/README.ja.md) | [한국어](docs/README.ko.md) | [العربية](docs/README.ar.md) <br>

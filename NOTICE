@@ -1,0 +1,13 @@
+This repository is an independent community adaptation of Fish Speech / OpenAudio-S1-mini.
+
+Upstream project: https://github.com/fishaudio/fish-speech
+Upstream source baseline: d3df505 (Fish Audio)
+Upstream copyright notice: Copyright 2024 Fish Audio
+
+The upstream LICENSE file is retained. This repository adds the local React-based
+Fish Speech Studio, WSL launchers, narration workflows, and an optional background
+inference profile. Some upstream files have also been modified for this adaptation.
+
+This project is not an official Fish Audio project and is not endorsed by Fish Audio.
+Model weights are not included. Check the model's separate terms before downloading
+or using them.
